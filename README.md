@@ -8,48 +8,37 @@ You don't have to be a tech person to use anything I make. My agents talk to you
 
 <br>
 
-## What I've built
+## Skills
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **[College Buddy](https://github.com/mssheajohnson/powerhouse-college-buddy):** a study partner for adults going back to school. Free to download.
+- **Pencil Plan:** your day, one task at a time
+- **Clarity Coach:** get clear on your business
+- **Discipline Coach:** stay consistent
+- **Reinvention Coach:** start your next chapter
 
-### Agents
+<br>
+
+## Coming soon
+
+- **Business Health Check:** a checkup that shows you what your business still needs
+- **12-Week Planner:** turns your goals into a plan you can follow
+- **Business Information Master:** keeps your business details in one place
+- **Website Bundle:** design, words, upkeep and the little things people forget
+
+<br>
+
+<details>
+<summary><b>See more of my work</b></summary>
+<br>
 
 - **Executive Assistant:** your inbox, calendar and reminders
 - **Social Media Manager:** your weekly plan, posts and captions
 - **Videographer:** what to film, cue cards and your best take
 - **Ad Manager:** small ad tests and what your numbers mean
 
-</td>
-<td width="50%" valign="top">
-
-### Skills
-
-- **[College Buddy](https://github.com/mssheajohnson/powerhouse-college-buddy):** a study partner for adults going back to school. Free to download.
-- **Pencil Plan:** your day, one task at a time
-
-<details>
-<summary><b>See more skills</b></summary>
-<br>
-
-- **Clarity Coach:** get clear on your business
-- **Discipline Coach:** stay consistent
-- **Reinvention Coach:** start your next chapter
+**On the way:** Client Follow-Up, Find My Next Agent and Email Cleanup
 
 </details>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## Coming soon
-
-- **Client Follow-Up:** remembers who you need to get back to and drafts the message
-- **Find My Next Agent:** looks at how you work and helps you choose which agent to add next
-- **Email Cleanup:** helps you clear out a crowded inbox
 
 <br>
 
