@@ -32,6 +32,9 @@ You don't have to be a tech person to use anything I make. My agents talk to you
 <summary><b>See more of my work</b></summary>
 <br>
 
+**Social Media Team:** four agents that work together on one plan
+
+- **Team Lead:** keeps the whole team on the same plan
 - **Social Media Manager:** your weekly plan, posts and captions
 - **Videographer:** what to film, cue cards and your best take
 - **Ad Manager:** small ad tests and what your numbers mean
