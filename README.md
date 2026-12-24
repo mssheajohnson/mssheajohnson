@@ -11,6 +11,7 @@ You don't have to be a tech person to use anything I make. My agents talk to you
 ## Skills
 
 - **[College Buddy](https://github.com/mssheajohnson/powerhouse-college-buddy):** a study partner for adults going back to school. Free to download.
+- **[Executive Assistant](https://github.com/mssheajohnson/powerhouse-executive-assistant):** your inbox, calendar and reminders. Free to download.
 - **Pencil Plan:** your day, one task at a time
 - **Clarity Coach:** get clear on your business
 - **Discipline Coach:** stay consistent
@@ -31,7 +32,6 @@ You don't have to be a tech person to use anything I make. My agents talk to you
 <summary><b>See more of my work</b></summary>
 <br>
 
-- **Executive Assistant:** your inbox, calendar and reminders
 - **Social Media Manager:** your weekly plan, posts and captions
 - **Videographer:** what to film, cue cards and your best take
 - **Ad Manager:** small ad tests and what your numbers mean
@@ -54,7 +54,7 @@ You don't have to be a tech person to use anything I make. My agents talk to you
 
 ## Want one for your business?
 
-College Buddy is the one you can download here. If you'd like help with any of the others, **[tell me what you need](https://mssheajohnson.com/ai-assistant)**, and I'll get back to you.
+College Buddy and Executive Assistant are the two you can download here. If you'd like help with any of the others, **[tell me what you need](https://mssheajohnson.com/ai-assistant)**, and I'll get back to you.
 
 You can also find me at [mssheajohnson.com](https://mssheajohnson.com).
 
