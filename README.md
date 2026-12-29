@@ -7,6 +7,7 @@ I build Claude plugins for small business owners and adult students. They are fr
 | Plugin | What it does | Version |
 | --- | --- | --- |
 | [Executive Assistant](https://github.com/mssheajohnson/powerhouse-executive-assistant) | Manages your inbox, calendar, meetings and follow-ups | 4.0.0 |
+| [Organization Agent](https://github.com/mssheajohnson/powerhouse-organization-agent) | Learns how you think, then keeps your files in order | 1.0.3 |
 | [College Buddy](https://github.com/mssheajohnson/powerhouse-college-buddy) | Organizes coursework, plans study time and quizzes you | 1.0.1 |
 
 ## Standards
